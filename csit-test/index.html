@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSIT Admission Test</title>
+
+    <link rel="stylesheet" href="css/indexStyles.css">
+    <link rel="stylesheet" href="css/loginStyles.css">
+</head>
+
+<body>
+    <!-- Background glowing shapes -->
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+        <div class="shape shape-6"></div>
+    </div>
+
+    <div class="header">
+        <h1>Welcome to CSIT Admission Test</h1>
+    </div>
+
+    <div class="welcome-section">
+        <h2>Welcome, Future Innovator!</h2>
+        <p>This comprehensive assessment evaluates your readiness for the dynamic world of computer science through
+            three key dimensions</p>
+        <ul>
+            <li><strong>&lt;Computer Fundamentals&gt;</strong> Measuring your foundational knowledge of systems and
+                technical concepts</li>
+            <li><strong>&lt;Logic & Mathematics&gt;</strong> Assessing analytical reasoning and quantitative
+                problem-solving abilities</li>
+            <li><strong>&lt;Programming Mindset&gt;</strong> Evaluating your potential for computational thinking and
+                algorithmic problem-solving</li>
+        </ul>
+
+        <!-- Laptop design with code animation -->
+        <div class="laptop-container">
+            <div class="laptop">
+                <div class="laptop-screen">
+                    <div class="screen-content">
+                        <div class="code-animation">
+                            <div class="code-line">function calculateScore(answers) {<span class="cursor"></span></div>
+                            <div class="code-line">&nbsp;&nbsp;let score = 0;<span class="cursor"></span></div>
+                            <div class="code-line">&nbsp;&nbsp;answers.forEach(answer => {<span class="cursor"></span>
+                            </div>
+                            <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;if (answer.correct) score += 10;<span
+                                    class="cursor"></span></div>
+                            <div class="code-line">&nbsp;&nbsp;});<span class="cursor"></span></div>
+                            <div class="code-line">&nbsp;&nbsp;return score;<span class="cursor"></span></div>
+                            <div class="code-line">}<span class="cursor"></span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="laptop-base"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="login-area">
+        <div class="input-field">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" placeholder="Enter your username" autocomplete="username">
+        </div>
+        <div class="input-field">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter your Password"
+                autocomplete="current-password">
+        </div>
+        <div class="buttons">
+            <button class="btn btn-login main-btn" id="loginBtn">Login</button>
+            <button class="btn btn-start main-btn" id="startBtn" disabled>Start Test</button>
+            <button class="btn btn-signin" id="signInBtn">Sign up</button>
+        </div>
+
+    </div>
+
+    <!-- Login Modal Window -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="login-modal">
+            <button class="close-modal" id="closeModal">×</button>
+
+            <div class="modal-header">
+                <h2 class="modal-title">Create Account</h2>
+                <p class="modal-subtitle">Enter your details to register</p>
+            </div>
+
+            <!-- Alert Messages -->
+            <div class="alert alert-success" id="successAlert" style="display: none;">Registration successful!</div>
+            <div class="alert alert-error" id="errorAlert" style="display: none;">Please fill all fields correctly</div>
+
+            <form class="login-form" id="loginForm">
+                <div class="input-group">
+                    <label class="input-label" for="modalUsername">Username</label>
+                    <input type="text" id="modalUsername" class="input-field" placeholder="Enter your username" required
+                        autocomplete="username">
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label" for="modalPassword">Password</label>
+                    <input type="password" id="modalPassword" class="input-field" placeholder="Enter your password"
+                        required autocomplete="new-password">
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label" for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" class="input-field" placeholder="Re-enter your password"
+                        required autocomplete="new-password">
+                </div>
+
+                <div class="modal-buttons">
+                    <button type="button" class="btn-modal btn-cancel" id="cancelLogin">Cancel</button>
+                    <button type="submit" class="btn-modal btn-save" id="saveLogin">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Start Test Modal Window -->
+    <div class="modal-overlay" id="startTestModal">
+        <div class="login-modal">
+            <button class="close-modal" id="closeStartModal">×</button>
+
+            <div class="modal-header">
+                <h2 class="modal-title">Choose a Section to Start</h2>
+                <p class="modal-subtitle">Select what you want to begin with</p>
+            </div>
+
+            <div class="modal-options">
+                <div class="option" id="questionsOption">
+                    <div class="option-title">Questions</div>
+                    <div class="option-desc">The questions are self-explanatory without any guidance</div>
+                </div>
+
+                <div class="option" id="instructionsOption">
+                    <div class="option-title">Instructions</div>
+                    <div class="option-desc">Websites, videos, and files that you can use to gain information about
+                        computer science before starting the questions</div>
+                </div>
+            </div>
+
+            <div class="modal-buttons">
+                <button type="button" class="btn-modal btn-cancel" id="cancelStart">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Questions Selection Modal -->
+    <div class="modal-overlay" id="questionsModal">
+        <div class="login-modal">
+            <button class="close-modal" id="closeQuestionsModal">×</button>
+
+            <div class="modal-header">
+                <h2 class="modal-title">Select Number of Questions</h2>
+                <p class="modal-subtitle">Choose your preferred test length</p>
+            </div>
+
+            <div class="questions-options">
+                <div class="question-option" data-questions="40">
+                    <div class="option-number">40</div>
+                    <div class="option-label">Questions</div>
+                    <div class="option-desc">Quick Assessment (20-30 mins)</div>
+                </div>
+
+                <div class="question-option" data-questions="60">
+                    <div class="option-number">60</div>
+                    <div class="option-label">Questions</div>
+                    <div class="option-desc">Standard Test (40-50 mins)</div>
+                </div>
+
+                <div class="question-option" data-questions="80">
+                    <div class="option-number">80</div>
+                    <div class="option-label">Questions</div>
+                    <div class="option-desc">Comprehensive Exam (60-70 mins)</div>
+                </div>
+            </div>
+
+            <div class="modal-buttons">
+                <button type="button" class="btn-modal btn-cancel" id="cancelQuestions">Cancel</button>
+                <button type="button" class="btn-modal btn-save" id="startQuestions">GO</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/indexJS.js"></script>
+    <script src="js/loginJS.js"></script>
+    <script src="js/startJS.js"></script>
+    <script src="js/navigation.js"></script>
+
+</body>
+
+</html>

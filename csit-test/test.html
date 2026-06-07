@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSIT Admission Test</title>
+
+    <!-- Styles (كما هي بدون تغيير) -->
+    <link rel="stylesheet" href="css/testStyles.css" />
+    <link rel="stylesheet" href="css/loginStyles.css" />
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <div class="test-container">
+
+        <!-- HEADER -->
+        <header class="test-header">
+            <div class="test-info">
+                <div class="question-counter">
+                    Question:
+                    <span id="currentQuestion">1</span>
+                    of
+                    <span id="totalQuestions">0</span>
+                </div>
+                <div class="timer">
+                    Time Remaining:
+                    <span id="timeLeft">00:00</span>
+                </div>
+            </div>
+
+            <div class="test-title">
+                <h1>CSIT Admission Examination</h1>
+            </div>
+        </header>
+
+        <!-- PROGRESS -->
+        <div class="progress-section">
+            <div class="progress-header">
+                <div class="progress-text">
+                    Progress:
+                    <span id="progressText">0%</span>
+                </div>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+            </div>
+        </div>
+
+        <!-- QUESTION -->
+        <main class="question-section">
+
+            <div class="question-text" id="questionText">
+                Loading question...
+            </div>
+
+            <div class="options-container" id="optionsContainer">
+                <!-- الخيارات تُحقن من testJS.js -->
+            </div>
+
+            <!-- ACTIONS -->
+            <div class="actions-section">
+                <button class="btn-confirm" id="confirmBtn" disabled>
+                    ✅ Confirm Selection
+                </button>
+
+                <button class="btn-next" id="nextBtn" disabled>
+                    Next Question ›
+                </button>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- COMPLETION MODAL -->
+    <div class="completion-modal" id="completionModal">
+        <div class="completion-content">
+            <div class="completion-icon">🎉</div>
+            <h2 class="completion-title">Exam Completed!</h2>
+            <p class="completion-message">
+                You have completed the exam successfully.<br />
+                Thank you for your participation.
+            </p>
+            <div class="completion-buttons">
+                <button class="btn-completion btn-final-report"
+                    onclick="window.location.href='report.html'">
+                    Final Report 📊
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- Scripts -->
+<script src="js/testJS.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+ID,Question,Option A,Option B,Option C,Option D,Correct Answer
+1,What does EHR stand for?,Electronic Health Record,Electronic Hospital Record,Electronic Health Registration,Electronic Health Reporting,A
+2,Which is the primary purpose of a Hospital Information System (HIS)?,Manage only financial data,Integrate clinical, administrative, and financial functions,Control medical equipment only,Store patient images only,B
+3,What is HL7 primarily used for?,Medical device manufacturing,Healthcare data exchange between systems,Patient monitoring,Medical imaging storage,B
+4,What does PACS stand for?,Picture Archiving and Communication System,Patient Archiving and Communication System,Physician Access and Communication System,Picture Access and Control System,A
+5,Which certification is important for EHR systems in the US?,HIPAA,ISO 9001,MRI,FDA,A
+6,What is the main goal of telemedicine?,Reduce face-to-face visits only,Provide remote clinical services using technology,Replace all hospital staff,Automate surgeries only,B
+7,What does DICOM standardize?,Hospital billing,Medical imaging and related information,Patient scheduling,Nursing documentation,B
+8,Which is a key feature of Clinical Decision Support Systems (CDSS)?,Automated diagnosis,Providing alerts and recommendations to clinicians,Replacing physicians,Controlling medical robots,B
+9,What is CPOE in healthcare?,Computerized Patient Order Entry,Computerized Physician Order Entry,Clinical Patient Order Entry,Clinical Physician Order Entry,B
+10,Which protects patient health information in the US?,HIPAA Privacy Rule,GDPR,FDA regulations,ISO standards,A
+11,What does LOINC stand for?,Logical Observation Identifiers Names and Codes,Laboratory Observation International Codes,Logical Order of International Clinical codes, Laboratory Observation Identifiers Names and Codes,A
+12,What is the purpose of a master patient index (MPI)?,Track medical supplies,Maintain unique identifiers for patients across systems,Schedule appointments,Manage physician credentials,B
+13,What does SNOMED CT represent?,Systematic Nomenclature of Medicine - Clinical Terms,Standard Nomenclature of Medical Terms,Systematic Notation of Medical Data,Standard Notation of Clinical Terms,A
+14,Which system is used for pharmacy management in hospitals?,PACS,LIS,Pharmacy Information System,RIS,C
+15,What is health informatics?,Study of medical devices only,Interdisciplinary field using IT to improve healthcare,Only electronic medical records,Only hospital management systems,B
+16,What does RIS stand for?,Radiology Information System, Radiology Information System, Radiology Information System, Radiology Information System,A
+17,What is interoperability in healthcare systems?,Ability of different systems to exchange and use data,Using only one vendor's systems,Manual data entry,Paper-based systems,A
+18,What is a medical device regulated by FDA in the US?,All software used in hospitals,Only implantable devices,Any instrument used in diagnosis/treatment/prevention of disease,Only surgical instruments,C
+19,What does BCMA help prevent?,Patient identification errors,Medication administration errors, Billing errors,Appointment scheduling errors,B
+20,What is mHealth?,Mobile health applications and technologies,Hospital management,Medical imaging,Medical device manufacturing,A
+21,What is the purpose of clinical documentation improvement (CDI)?,Improve medical device maintenance,Enhance quality and accuracy of medical records,Reduce hospital size,Increase medical equipment purchases,B
+22,What does LIS stand for?,Laboratory Information System, Laboratory Information System, Laboratory Information System, Laboratory Information System,A
+23,What is meaningful use in EHR context?,Using EHR for billing only,Using EHR to improve quality, safety, efficiency,Using paper records,Using EHR for research only,B
+24,What is a health information exchange (HIE)?,Electronic sharing of healthcare information between organizations,Patient medical record,Single hospital's database,Medical equipment network,A
+25,What does CDA stand for in healthcare IT?,Clinical Document Architecture,Clinical Data Architecture,Clinical Documentation Access,Clinical Data Access,A
+26,What is the role of a clinical informaticist?,Only fix computers,Bridge gap between clinicians and IT professionals,Only manage databases,Only develop software,B
+27,What does EMR stand for?,Electronic Medical Record,Electronic Medical Registration,Electronic Medical Reporting,Electronic Medical Review,A
+28,What is the difference between EMR and EHR?,No difference,EMR is single practice, EHR is comprehensive across providers,EMR is paper-based, EHR is electronic,EHR is for billing only,B
+29,What is a wearable medical device?,Large hospital equipment,Portable devices that monitor health parameters,Devices for surgery only,Laboratory equipment,B
+30,What does CMS regulate in US healthcare?,Medical software only,Hospital buildings only,Medicare and Medicaid programs,Drug manufacturing only,C
+31,What is computerized provider order entry (CPOE) used for?,Patient entertainment,Entering medical orders electronically,Medical imaging,Staff scheduling,B
+32,What is a clinical data repository?,Storage for medical supplies,Centralized database of clinical patient data,Doctor's office,Medical library,B
+33,What is the purpose of patient portals?,Allow patients to access their health information online,Control medical devices,Schedule surgeries only,Manage hospital finances,A
+34,What does ICD-10 represent?,International Classification of Diseases, 10th revision,Internet Clinical Data version 10,International Clinical Documentation,Internal Classification of Diseases,A
+35,What is a smart hospital?,Hospital with many computers, Hospital using IoT, AI, and advanced IT for better care,Hospital with green buildings only,Hospital with robotic surgeons only,B
+36,What is precision medicine?,Same treatment for all patients,Tailoring medical treatment to individual characteristics,Using only alternative medicine,Medicine based on astrology,B
+37,What does RPM stand for in healthcare?,Remote Patient Monitoring,Remote Physician Monitoring,Regional Patient Management,Routine Patient Management,A
+38,What is a medical algorithm?,Step-by-step procedure for diagnosis/treatment,Medical equipment manual,Hospital policy,Patient consent form,A
+39,What is the purpose of clinical terminology standards?,Ensure consistent meaning of medical terms,Make terms complicated,Reduce documentation,Increase paperwork,A
+40,What does EHR certification ensure?,EHR systems meet specific standards,EHR is free,EHR works only on Apple devices,EHR replaces all staff,A
+41,What is a digital twin in healthcare?,Medical robot,Virtual replica of patient's physiology for simulation,Electronic medical record,Medical imaging software,B
+42,What is population health management?,Managing individual patients only,Improving health outcomes of a defined group,Managing hospital staff,Controlling medical device inventory,B
+43,What does AI in healthcare typically involve?,Replacing all doctors,Machine learning for diagnosis assistance,Only robotic surgery,Only administrative tasks,B
+44,What is blockchain's potential use in healthcare?,Replacing all databases,Secure health data exchange and integrity,Medical device control,Patient entertainment,B
+45,What is a clinical pathway?,Hospital hallway,Standardized care plan for specific condition,Path for medical equipment,Doctor's schedule,B
+46,What does usability testing in health IT ensure?,Systems are easy to use and efficient,Systems are expensive,Systems work only for IT staff,Systems replace training,A
+47,What is the Internet of Medical Things (IoMT)?,Internet for doctors only,Network of connected medical devices/applications,Hospital wifi,Medical research internet,B
+48,What is clinical analytics?,Analysis of clinical data to improve care,Financial analysis only,Equipment maintenance analysis,Staff performance reviews only,A
+49,What is a health IT dashboard?,Car dashboard modified for hospitals,Visual display of key healthcare metrics,Patient bed control,Medical device control panel,B
+50,What does data mining in healthcare help with?,Discovering patterns in large health datasets,Digging for medical supplies,Mining minerals for drugs,Destroying old data,A

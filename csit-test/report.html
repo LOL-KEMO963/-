@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Report - CSIT Admission Test</title>
+    <link rel="stylesheet" href="css/reportStyles.css">
+    <link rel="stylesheet" href="css/loginStyles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <!-- Background glowing shapes -->
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <div class="report-container">
+        <!-- Report Header -->
+        <header class="report-header">
+            <h1 class="report-title"># FINAL REPORT</h1>
+            <p class="report-subtitle">Comprehensive Analysis of Your Academic Orientation</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="report-content">
+            <!-- Chart Section -->
+            <section class="chart-section">
+                <h2 class="chart-title">Specialization Distribution</h2>
+                <div class="chart-container">
+                    <canvas id="specializationChart"></canvas>
+                </div>
+                <div class="chart-legend">
+                    <div class="legend-item">
+                        <div class="legend-color" style="background-color: var(--information-systems);"></div>
+                        <span class="legend-text">Information Systems</span>
+                        <span class="legend-percentage" id="infoSystemsPercent">35%</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color" style="background-color: var(--computer-science);"></div>
+                        <span class="legend-text">Computer Science</span>
+                        <span class="legend-percentage" id="csPercent">30%</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color" style="background-color: var(--cybersecurity);"></div>
+                        <span class="legend-text">Cybersecurity</span>
+                        <span class="legend-percentage" id="cyberPercent">20%</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color" style="background-color: var(--medical-systems);"></div>
+                        <span class="legend-text">Medical Systems</span>
+                        <span class="legend-percentage" id="medicalPercent">15%</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Specializations Section -->
+            <section class="specializations-section">
+                <h2 class="specializations-title">Specializations</h2>
+                <div class="specializations-grid">
+                    <button class="specialization-btn" data-specialization="information-systems">
+                        <div class="specialization-color" style="background-color: var(--information-systems);"></div>
+                        <span class="specialization-name">Information Systems</span>
+                        <span class="specialization-percentage" id="infoSystemsBtnPercent">35%</span>
+                    </button>
+
+                    <button class="specialization-btn" data-specialization="computer-science">
+                        <div class="specialization-color" style="background-color: var(--computer-science);"></div>
+                        <span class="specialization-name">Computer Science</span>
+                        <span class="specialization-percentage" id="csBtnPercent">30%</span>
+                    </button>
+
+                    <button class="specialization-btn" data-specialization="cybersecurity">
+                        <div class="specialization-color" style="background-color: var(--cybersecurity);"></div>
+                        <span class="specialization-name">Cybersecurity</span>
+                        <span class="specialization-percentage" id="cyberBtnPercent">20%</span>
+                    </button>
+
+                    <button class="specialization-btn" data-specialization="medical-systems">
+                        <div class="specialization-color" style="background-color: var(--medical-systems);"></div>
+                        <span class="specialization-name">Medical Systems</span>
+                        <span class="specialization-percentage" id="medicalBtnPercent">15%</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Stats Section -->
+            <section class="stats-section">
+                <h2 class="stats-title">Performance Overview</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalQuestions">60</div>
+                        <div class="stat-label">Total Questions</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="correctAnswers">48</div>
+                        <div class="stat-label">Correct Answers</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="successRate">80%</div>
+                        <div class="stat-label">Success Rate</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="timeSpent">45:30</div>
+                        <div class="stat-label">Time Spent</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Actions Section -->
+        <footer class="actions-section">
+            <button class="btn-action btn-home" onclick="window.location.href = 'index.html'">
+                🏠 Back to Home
+            </button>
+        </footer>
+    </div>
+
+<script src="js/reportJS.js"></script>
+
+
+</body>
+
+</html>

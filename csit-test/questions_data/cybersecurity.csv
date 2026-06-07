@@ -1,0 +1,51 @@
+ID,Question,Option A,Option B,Option C,Option D,Correct Answer
+1,What does CIA triad stand for in cybersecurity?,Confidentiality, Integrity, Availability,Confidentiality, Integrity, Authentication,Control, Integrity, Availability,Confidentiality, Internet, Availability,A
+2,Which type of attack intercepts communication between two parties?,Phishing,DDoS,Man-in-the-Middle,Ransomware,C
+3,What is the purpose of a firewall?,To detect viruses,To monitor network traffic and block unauthorized access,To encrypt data,To store passwords,B
+4,Which of these is a strong password characteristic?,Uses personal information,Contains only letters,Is at least 12 characters with mix of character types,Is the same across all accounts,C
+5,What is two-factor authentication?,Using two passwords,Using password and biometrics or token,Using username and password,Using two different usernames,B
+6,What does DDoS stand for?,Distributed Denial of Service,Direct Denial of Service,Digital Denial of Service,Data Denial of Service,A
+7,Which encryption method uses the same key for encryption and decryption?,Asymmetric encryption,Public key encryption,Symmetric encryption,Hash encryption,C
+8,What is phishing?,Physical intrusion to steal data,Malicious software that encrypts data,Fraudulent attempt to obtain sensitive information by disguising as trustworthy entity,A type of firewall,C
+9,What is a vulnerability in cybersecurity?,A type of antivirus,A weakness that can be exploited by threats,A security policy,A type of encryption,B
+10,What does SSL/TLS provide?,Firewall protection,Secure communication over networks,Virus scanning,Password storage,B
+11,What is ransomware?,Software that monitors keystrokes,Malware that encrypts files and demands payment,Hardware that blocks network access,A type of phishing attack,B
+12,What is the primary purpose of encryption?,To increase internet speed,To make data unreadable without proper key,To compress data,To backup data,B
+13,Which is an example of social engineering?,Buffer overflow,Phishing email,SQL injection,Cross-site scripting,B
+14,What is a zero-day vulnerability?,A vulnerability known for zero days,A vulnerability that is exploited before the vendor is aware of it,A vulnerability that affects zero systems,A vulnerability with zero impact,B
+15,What does VPN stand for?,Virtual Private Network,Verified Private Network,Virtual Protected Network,Verified Protected Network,A
+16,What is a honeypot in cybersecurity?,A type of malware,A decoy system to attract and detect attackers,A password management tool,A firewall configuration,B
+17,Which protocol is used for secure email transmission?,HTTP,FTP,SMTP,SSH,C
+18,What is the difference between white hat and black hat hackers?,White hat hackers work legally, black hat illegally,They use different tools,There is no difference,White hat hackers are more skilled,A
+19,What is SQL injection?,Injecting SQL into a database to manipulate or steal data,A type of phishing,Encrypting SQL databases,A firewall technique,A
+20,What does IDS stand for?,Intrusion Detection System,Internet Defense System,Intrusion Defense System,Internet Detection System,A
+21,What is biometric authentication?,Using passwords,Using fingerprints, retina scans, or facial recognition,Using security questions,Using encryption keys,B
+22,What is a patch in cybersecurity?,A new hardware device,A software update to fix vulnerabilities,A type of malware,A backup process,B
+23,What is multi-factor authentication?,Using multiple usernames,Using two or more authentication methods,Using multiple firewalls,Using different passwords for different accounts,B
+24,What is the purpose of penetration testing?,To infect systems with malware,To simulate attacks to identify vulnerabilities,To backup data,To monitor employee activity,B
+25,What is a brute force attack?,Trying all possible combinations to crack passwords,Sending phishing emails,Intercepting network traffic,Exploiting software vulnerabilities,A
+26,What does PII stand for?,Personal Identifiable Information,Personal Internet Information,Protected Identifiable Information,Private Internet Information,A
+27,Which is NOT a type of malware?,Virus,Firewall,Worm,Trojan,B
+28,What is cross-site scripting (XSS)?,Injecting malicious scripts into web pages viewed by others,Stealing cookies,Both A and B,Neither A nor B,C
+29,What is the principle of least privilege?,Giving users maximum access,The oldest privilege gets most access,Giving users only the access they need,All users have admin access,C
+30,What does IPS stand for?,Intrusion Prevention System,Internet Protection System,Intrusion Protection System,Internet Prevention System,A
+31,What is a security audit?,A review of security policies and controls,A type of firewall,Antivirus software,A backup process,A
+32,What is hashing used for?,Encrypting data for transmission,Creating fixed-size string from data (verifying data integrity),Compressing data,Storing passwords securely,B
+33,What is a rootkit?,A type of antivirus,Malware that hides its existence and provides remote access,A password manager,A firewall,B
+34,What is social engineering?,Coding vulnerabilities,Manipulating people to divulge confidential information,Network attacks,Encryption techniques,B
+35,What is a security policy?,A hardware device,A set of rules for securing an organization's information,Software for encryption,A type of firewall,B
+36,What is the difference between symmetric and asymmetric encryption?,Symmetric uses one key, asymmetric uses two,Symmetric is faster,Both A and B,Neither A nor B,C
+37,What is a Trojan horse?,Malware disguised as legitimate software,A virus that replicates,A type of phishing,Hardware device,A
+38,What does BYOD stand for?,Bring Your Own Device,Bring Your Own Data,Buy Your Own Device,Build Your Own Device,A
+39,What is war driving?,Driving and searching for wireless networks to exploit,Driving to a data center,A type of DDoS attack,A password cracking method,A
+40,What is a firewall rule?,A rule for employee behavior,A rule defining what traffic is allowed/blocked,A password policy,A backup schedule,B
+41,What is the purpose of antivirus software?,To block network traffic,To detect and remove malware,To encrypt data,To manage passwords,B
+42,What is a security incident?,Any event that compromises security,A scheduled security audit,A type of firewall,A backup process,A
+43,What is network segmentation?,Dividing network into smaller segments for security,Increasing network speed,Connecting multiple networks,Decreasing network security,A
+44,What is a security token?,A physical device for authentication,A type of malware,A firewall rule,A backup device,A
+45,What is a data breach?,Unauthorized access to confidential data,A security policy,A type of encryption,A firewall configuration,A
+46,What is the difference between encryption and hashing?,Encryption is reversible, hashing is not,Both are the same,Encryption is for passwords only,Hashing is for networks only,A
+47,What is a security patch?,A new security policy,A software update fixing vulnerabilities,A type of malware,A hardware upgrade,B
+48,What is risk assessment in cybersecurity?,Identifying and evaluating risks,Installing antivirus,Creating passwords,Backing up data,A
+49,What is a digital certificate?,A document proving digital identity,A type of malware,A firewall configuration,A backup method,A
+50,What is incident response?,Planning for security incidents,A type of attack,Antivirus software,A firewall feature,A

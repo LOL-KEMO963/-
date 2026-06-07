@@ -1,0 +1,51 @@
+Question ID,Question,Option A,Option B,Option C,Option D,Correct Answer
+1,Which of these defines an information system?,Only hardware collection,Interaction between people, processes, data, and technology to achieve goals,A word processing program,A system for only storing files,B
+2,What is the main component in an information system model?,Hardware only,People, processes, data, hardware, software, and networks,User interface,Servers only,B
+3,Which of these is a type of information system by management level?,Transaction Processing Systems (TPS),Gaming systems,Entertainment systems,Multimedia systems,A
+4,What is the role of Decision Support Systems (DSS)?,Only payroll processing,Supporting managers in semi-structured decision making,Only database management,Scheduling tables,B
+5,What is the query language used with relational databases?,Java,Python,SQL,C++,C
+6,Which of these is a phase in the Systems Development Life Cycle (SDLC)?,Design,Entertainment,Relaxation,Playing games,A
+7,What is the main purpose of an ERP system?,Game management,Coordinating and managing all organizational processes,Website design,Application programming,B
+8,Which of these is an advantage of cloud computing?,Complete reliance on local hardware only,Flexibility and on-demand scalability,Need for high initial investment,Difficulty accessing from anywhere,B
+9,What is the primary goal of systems analysis?,Identifying user needs and designing appropriate systems,Only programming applications,Network management,Hardware design,A
+10,What is the main difference between data and information?,No difference,Data are raw facts, while information is processed data that has meaning,Information is less valuable than data,Data is always only digital,B
+11,What is the function of a Database Management System (DBMS)?,Only managing hardware,Creating, updating, managing databases and retrieving information,Designing graphical interfaces,Programming games,B
+12,Which of these is a security threat to information systems?,Malware (Malicious Software),New hardware,Open-source software,Good documentation,A
+13,Which development model relies on iterations and incremental development?,Waterfall model,Agile model,Freeze model,Straight-line model,B
+14,What is the purpose of Business Intelligence (BI) systems?,Analyzing historical data to support strategic decisions,Mobile application programming,Network design,Managing printers only,A
+15,What type of network covers a small geographical area like a single building?,Wide Area Network (WAN),Local Area Network (LAN),The internet,Satellite network,B
+16,What is the fundamental communication protocol of the internet?,FTP,HTTP,TCP/IP,SMTP,C
+17,What markup language is used in designing web pages?,Java,Python,HTML,SQL,C
+18,What is a popular open-source operating system used in servers?,Windows,Linux,macOS,DOS,B
+19,Which database model organizes data in tables with rows and columns?,Hierarchical model,Relational model,Network model,Object-oriented model,B
+20,What is the process of extracting patterns and knowledge from large data sets?,Text processing,Data cleaning,Data Mining,Data copying,C
+21,Which system handles an organization's daily routine operations?,Expert systems,Transaction Processing Systems (TPS),Decision support systems,Artificial intelligence systems,B
+22,What is the concept of "Big Data"?,Small sized data,Data characterized by Volume, Velocity, and Variety (3V),Only textual data,Worthless data,B
+23,Which project management approach divides projects into short tasks called "Sprints"?,Waterfall,Scrum,Direct,Random,B
+24,What is the secure protocol for data transfer on the web?,HTTP,FTP,Telnet,HTTPS,D
+25,Which operating system was developed by Microsoft?,Linux,iOS,Android,Windows,D
+26,Which tool is used for business process modeling and activity sequencing?,Excel,PowerPoint,UML,Photoshop,C
+27,Which component is responsible for managing and storing data in a computer system?,Keyboard,Central Processing Unit,Storage unit,Hard disk,D
+28,Which cloud service provides Infrastructure as a Service (IaaS)?,Google Docs,Amazon Web Services (EC2),Facebook,YouTube,B
+29,What is the goal of using Firewalls?,Speeding up the internet,Preventing unauthorized access to a network,Increasing storage capacity,Improving screen clarity,B
+30,Which malicious program spreads through networks and infects files?,Virus,Adware,Keylogger,Spyware,A
+31,In which SDLC phase is the source code written?,Analysis,Design,Development,Maintenance,C
+32,Which concept refers to protecting information from unauthorized access?,Performance,Availability,Integrity,Confidentiality,D
+33,Which development model relies on rapid prototyping?,Spiral model,Waterfall model,Prototyping model,Static model,C
+34,Which technology allows running multiple operating systems on a single physical hardware?,Cloud storage,Unloading,Transmission,Virtualization,D
+35,What is an API in the context of software?,A programming language,An Application Programming Interface for interaction between software,An operating system,An input device,B
+36,Which database is used for applications requiring fast processing of large amounts of unstructured data?,Relational databases,NoSQL databases,Hierarchical databases,Paper databases,B
+37,What is the process of converting data into an unreadable format without a key?,Compression,Encryption,Copying,Transmission,B
+38,Which is a popular Content Management System for creating websites?,Photoshop,WordPress,Excel,PowerPoint,B
+39,Which component is considered the "brain" of the computer?,Hard disk,RAM (Random Access Memory),Central Processing Unit,Motherboard,C
+40,For what was Blockchain technology originally used?,Word processing,Digital currencies like Bitcoin,Graphic design,Game programming,B
+41,Which service hosts web applications and fully manages the infrastructure?,IaaS,PaaS (like Google App Engine),On-premise,SaaS,B
+42,Which model describes the relationship between entities in a database?,Data model,Network model,Flow model,Hierarchical model,A
+43,Which protocol is used for sending email?,HTTP,FTP,SMTP,Telnet,C
+44,Which programming language is suitable for data analysis and machine learning?,HTML,Python,CSS,SQL,B
+45,What is the difference between input and output in information systems?,No difference,Input is receiving data, output is presenting results,Input is only storage,Output is only processing,B
+46,Which concept refers to a system's ability to handle increased load?,Security,Availability,Scalability,Integration,C
+47,Which system uses artificial intelligence to simulate human experts in a specific field?,Decision support systems,Transaction processing systems,Expert systems,Database management systems,C
+48,Which tool is used to create reports and dashboards from database data?,Text processor,Reporting Tool,Image editor,Media player,B
+49,What is the process of ensuring the system meets required specifications?,Analysis,Design,Testing,Documentation,C
+50,Which cloud pricing model charges only for what you use?,Fixed monthly subscription,Upfront purchase,Pay-as-you-go,Free for life,C

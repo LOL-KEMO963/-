@@ -1,0 +1,51 @@
+ID,Question,Option A,Option B,Option C,Option D,Correct Answer
+1,What does CPU stand for?,Central Process Unit,Computer Processing Unit,Central Processing Unit,Core Processing Unit,C
+2,Which data structure follows LIFO principle?,Queue,Stack,Linked List,Tree,B
+3,What is the time complexity of binary search?,O(n),O(log n),O(n²),O(1),B
+4,Which is NOT a programming paradigm?,Object-oriented,Functional,Procedural,Compiled,D
+5,What does HTTP stand for?,HyperText Transfer Protocol,HyperText Transmission Protocol,HighText Transfer Protocol,Hyper Transfer Text Protocol,A
+6,Which language is primarily used for web styling?,JavaScript,HTML,CSS,Python,C
+7,What is the main purpose of an operating system?,Run applications only,Manage hardware and software resources,Store data,Connect to internet,B
+8,Which is a compiled language?,Python,JavaScript,Java,Ruby,C
+9,What does RAM stand for?,Random Access Memory,Read Access Memory,Rapid Access Memory,Random Available Memory,A
+10,What is a collection of related data called?,Algorithm,Database,Variable,Function,B
+11,Which algorithm sorts by repeatedly swapping adjacent elements?,Quick Sort,Merge Sort,Bubble Sort,Heap Sort,C
+12,What does OOP stand for?,Object-Oriented Programming,Object-Optimized Programming,Operational Object Programming,Oriented Object Programming,A
+13,Which is NOT a type of machine learning?,Supervised,Unsupervised,Reinforcement,Compiled,D
+14,What is the smallest unit of digital data?,Byte,Nibble,Bit,Word,C
+15,Which protocol is used for secure web communication?,HTTP,FTP,HTTPS,SMTP,C
+16,What does SQL stand for?,Structured Query Language,Simple Query Language,Standard Query Language,System Query Language,A
+17,Which is a non-linear data structure?,Array,Linked List,Stack,Graph,D
+18,What is the complexity of bubble sort in worst case?,O(n),O(log n),O(n²),O(n log n),C
+19,Which is a dynamically typed language?,C,Java,C++,Python,D
+20,What does API stand for?,Application Program Interface,Application Programming Interface,Applied Programming Interface,Application Protocol Interface,B
+21,Which is a search algorithm that requires sorted data?,Linear Search,Binary Search,Depth-First Search,Breadth-First Search,B
+22,What is the main purpose of DNS?,Encrypt data,Translate domain names to IP addresses,Store web pages,Manage databases,B
+23,Which is NOT a Python data structure?,List,Tuple,Dictionary,Vector,D
+24,What does IDE stand for?,Integrated Development Environment,Integrated Development Editor,Interface Development Environment,Interactive Development Environment,A
+25,Which algorithm uses divide and conquer approach?,Bubble Sort,Selection Sort,Merge Sort,Insertion Sort,C
+26,What is the default port for HTTP?,21,25,80,443,C
+27,Which is a version control system?,Git,Java,MySQL,Apache,A
+28,What does URL stand for?,Uniform Resource Locator,Universal Resource Locator,Uniform Resource Link,Universal Resource Link,A
+29,Which is a NoSQL database?,MySQL,PostgreSQL,MongoDB,Oracle,C
+30,What is the complexity of accessing an array element by index?,O(n),O(log n),O(1),O(n²),C
+31,Which is a Python web framework?,Django,Spring,React,Angular,A
+32,What does CSS stand for?,Cascading Style Sheets,Computer Style Sheets,Creative Style Sheets,Colorful Style Sheets,A
+33,Which is a sorting algorithm with O(n log n) average complexity?,Bubble Sort,Selection Sort,Quick Sort,Insertion Sort,C
+34,What is the main purpose of a firewall?,Speed up internet,Prevent unauthorized access,Store files,Display graphics,B
+35,Which is NOT a JavaScript framework?,React,Angular,Vue,Springboot,D
+36,What does VM stand for?,Virtual Machine,Visual Machine,Variable Machine,Vector Machine,A
+37,Which algorithm finds the shortest path in a graph?,Bubble Sort,Quick Sort,Dijkstra's,Binary Search,C
+38,What is recursion?,Looping without end,A function calling itself,Parallel processing,Data encryption,B
+39,Which is a containerization platform?,Docker,Python,MySQL,GitHub,A
+40,What does HTML stand for?,HyperText Markup Language,HighText Markup Language,HyperText Modeling Language,Hyper Transfer Markup Language,A
+41,Which is a Python testing framework?,JUnit,TestNG,Pytest,Mocha,C
+42,What is polymorphism in OOP?,One function, many forms,One class, many objects,Data hiding,Inheritance only,A
+43,Which is a cloud service model?,IaaS,PaaS,SaaS,All of the above,D
+44,What does JSON stand for?,JavaScript Object Notation,JavaScript Object Naming,Java Standard Object Notation,JavaScript Oriented Notation,A
+45,Which algorithm is used for network routing?,BFS,Dijkstra's,A*,All of the above,D
+46,What is encapsulation in OOP?,Bundling data and methods,Inheritance only,Function overloading,Memory management,A
+47,Which is a Linux distribution?,Ubuntu,Windows,iOS,Android,A
+48,What does SSL stand for?,Secure Socket Layer,Secure System Layer,Safe Socket Layer,System Security Layer,A
+49,Which data structure uses FIFO principle?,Stack,Queue,Tree,Graph,B
+50,What is the purpose of garbage collection?,Memory management,Data sorting,Network security,Code compilation,A

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Specialization Details - CSIT Admission Test</title>
+    <link rel="stylesheet" href="css/specialization-details.css">
+    <link rel="stylesheet" href="css/loginStyles.css">
+</head>
+
+<body>
+    <!-- Background glowing shapes -->
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <div class="specialization-container">
+        <!-- Header Section -->
+        <header class="specialization-header">
+            <div class="header-content">
+                <div class="specialization-icon" id="specializationIcon">💻</div>
+                <div class="header-text">
+                    <h1 class="specialization-title" id="specializationTitle">Specialization</h1>
+                    <p class="specialization-subtitle" id="specializationSubtitle">Detailed information and learning
+                        resources</p>
+                </div>
+                <div class="percentage-badge" id="percentageBadge">
+                    <span class="percentage-value" id="percentageValue">35%</span>
+                    <span class="percentage-label">Match</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="specialization-content">
+            <!-- Info Section -->
+            <section class="info-section">
+                <h2 class="section-title">📊 Your Performance</h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-icon">🎯</div>
+                        <div class="info-content">
+                            <h3>Specialization Match</h3>
+                            <p class="info-value" id="matchValue">35%</p>
+                            <p class="info-desc">Based on your answers and interests</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">⭐</div>
+                        <div class="info-content">
+                            <h3>Recommended Level</h3>
+                            <p class="info-value" id="levelValue">Intermediate</p>
+                            <p class="info-desc">Your current skill level</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🚀</div>
+                        <div class="info-content">
+                            <h3>Growth Potential</h3>
+                            <p class="info-value" id="growthValue">High</p>
+                            <p class="info-desc">Opportunities for development</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Description Section -->
+            <section class="description-section">
+                <h2 class="section-title">📖 About This Specialization</h2>
+                <div class="description-content" id="specializationDescription">
+                    Loading description...
+                </div>
+            </section>
+
+            <!-- Learning Resources Section -->
+            <section class="resources-section">
+                <h2 class="section-title">🎓 Learning Resources</h2>
+                <div class="resources-tabs">
+                    <button class="tab-btn active" data-tab="courses">Online Courses</button>
+                    <button class="tab-btn" data-tab="websites">Websites</button>
+                    <button class="tab-btn" data-tab="books">Study Materials</button>
+                    <button class="tab-btn" data-tab="tools">Tools & Software</button>
+                </div>
+
+                <div class="tab-content active" id="coursesTab">
+                    <div class="resources-grid" id="coursesGrid">
+                        <!-- Courses will be loaded dynamically -->
+                    </div>
+                </div>
+
+                <div class="tab-content" id="websitesTab">
+                    <div class="resources-grid" id="websitesGrid">
+                        <!-- Websites will be loaded dynamically -->
+                    </div>
+                </div>
+
+                <div class="tab-content" id="booksTab">
+                    <div class="resources-grid" id="booksGrid">
+                        <!-- Books will be loaded dynamically -->
+                    </div>
+                </div>
+
+                <div class="tab-content" id="toolsTab">
+                    <div class="resources-grid" id="toolsGrid">
+                        <!-- Tools will be loaded dynamically -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Career Paths Section -->
+            <section class="career-section">
+                <h2 class="section-title">💼 Career Opportunities</h2>
+                <div class="career-grid" id="careerGrid">
+                    <!-- Career paths will be loaded dynamically -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Actions Section -->
+        <footer class="actions-section">
+            <button class="btn-action btn-back" onclick="window.history.back()">
+                ← Back to Report
+            </button>
+            <button class="btn-action btn-download" id="downloadSpecialization">
+                📥 Download Resources
+            </button>
+        </footer>
+    </div>
+
+    <script src="js/specialization-details.js"></script>
+     <script src="js/navigation.js"></script>
+</body>
+
+</html>
